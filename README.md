@@ -7,6 +7,13 @@ USB 드라이브에 맥OS 버전별 설치 이미지 만들기
 
 ---
 
+![타겟 모델 번호](./MacModelIdentifier.PNG)   
+
+<br>   
+
+---
+
+![생성 가이드](./Usb Drive Create InstallImage.md)   
 
 
 
