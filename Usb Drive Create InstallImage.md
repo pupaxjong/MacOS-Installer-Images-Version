@@ -46,10 +46,18 @@ disk3 <--  이거 확인하고 해야 한다... disk3 이 아닐수도 있다.
 diskutil list
 ```
 
-디스크 번호3일때 (disk3)   
+- 디스크 번호3일때 (disk3)
+- 파티션을 모두 지우고 하나의 파티션으로 생성한다.
 ```sh
 diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
+```
 
+- 파티션을 필요한 갯수만큼 추가해서 생성한다. Sequoia 까지 6개만 만들거라서 6개만 생성한다.
+- Util 파티션은 남은 용량을 사용한다.
+  - 차후에 새로운 OS 추가할 경우 Util 에서 파티션 분할해서 사용한다.
+  - 디스크 유틸리티 앱에서 분할해도 되고
+  - 터미널에서는 아래에서 확인
+```sh
 diskutil partitionDisk disk3 GPT \
  JHFS+ Catalina 9.5G \
  JHFS+ BigSur 14.5G \
@@ -60,22 +68,25 @@ diskutil partitionDisk disk3 GPT \
  JHFS+ Util R
 ```
 
-### 파티션 분리할때
+### 파티션 분리할때 - 터미널에서 할 경우
 
-#### 파티션 분리 전에 가능한지 확인
-
+파티션 분리 전에 가능한지 확인
 ```sh
 diskutil verifyVolume /dev/disk3s8
 ```
 
-#### 오류가 없을때
-
+오류가 없을때
 ```sh
 sudo diskutil resizeVolume /dev/disk3s8 128g \
   JHFS+ NewPartition 25g
 ```
 
+오류가 있을 경우에는 디스크 유틸리티 앱에서 해보고 안되면 Util 파티션을 포멧하고 분할을 하면 된다.
+포멧하기 전에 백업 필수!!!!
+
 ---
+
+<br><br>
 
 ## USB 드라이브의 파티션 별로 MacOS 설치 이미지 만들기
 
