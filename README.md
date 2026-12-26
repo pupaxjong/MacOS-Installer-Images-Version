@@ -13,7 +13,7 @@ USB 드라이브에 맥OS 버전별 설치 이미지 만들기
 
 ---
 
-- [멀티 OS 설치 이미지 생성 가이드]([Usb\Drive\Create\InstallImage.md](https://github.com/pupaxjong/MacOS-Installer-Images-Version/blob/main/Usb%20Drive%20Create%20InstallImage.md)   
+- [멀티 OS 설치 이미지 생성 가이드](https://github.com/pupaxjong/MacOS-Installer-Images-Version/blob/main/Usb%20Drive%20Create%20InstallImage.md)   
 
 
 
