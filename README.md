@@ -21,4 +21,9 @@ USB 드라이브에 맥OS 버전별 설치 이미지 만들기
 
 ---
 
-# [패럴러즈 데스크톱 설치 가이드](https://github.com/pupaxjong/Parallels-Desktop/blob/main/README.md)
+# 추천 앱 설치
+
+- [추천 앱](https://github.com/pupaxjong/Mac-Utility/blob/main/README.md)
+
+  
+## [패럴러즈 데스크톱 설치 가이드](https://github.com/pupaxjong/Parallels-Desktop/blob/main/README.md)
