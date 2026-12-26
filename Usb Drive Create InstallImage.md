@@ -13,6 +13,7 @@
 카탈리니(20.25.8) 은 직접 다운로드 주소가 없어서 앱스토어에서 MacOS 설치쪽 찾아서 카탈리나만 다운로드를 한다.
 ```
 
+### 직접 다운로드하기
 - [Big Sur 11.7.11](https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg)
 - [Monterey 12.7.6](https://swcdn.apple.com/content/downloads/24/16/062-40406-A_LQ4WW26M04/j7bl9ygay5prezturwh72ai10fvseh2uhw/InstallAssistant.pkg)
 - [Ventura 13.7.8](https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg)
@@ -24,13 +25,6 @@
 ## usb 드라이브 파티션 나누기할때
 
 ```text
-disk3 <--  이거 확인하고 해야 한다... disk3 가 아닐수도 있다.
-디스크 유틸리티앱에서 확인하거나
-터미널에서 확인할 경우
-  -> diskutil list  로 disk 번호 확인할것
-```
-
-```Text
 ## Catalina 설치 파일 용량이 8.26G 라서 9,5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 8.32G 이므로 약 1G 여유 있음.
 ## Big Sur 설치 파일 용량이 12.45G 라서 14.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.18GB 이므로 1.3G 여유 있음.
 ## Monterey 설치 파일 용량이 12.45G 임. 15G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.66GB 이므로 1.2GB 여유 있음.
@@ -41,6 +35,18 @@ disk3 <--  이거 확인하고 해야 한다... disk3 가 아닐수도 있다.
 ## JHFS+ Util R 는 Util 파티션에 남은 용량 전체를 할당한다.
 ```
 
+```text
+disk3 <--  이거 확인하고 해야 한다... disk3 이 아닐수도 있다.
+디스크 유틸리티앱에서 확인하거나
+터미널에서 확인할 경우
+  -> diskutil list 로 disk 번호 확인할것
+```
+
+```sh
+diskutil list
+```
+
+디스크 번호3일때 (disk3)   
 ```sh
 diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
 
