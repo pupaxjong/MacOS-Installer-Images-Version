@@ -30,9 +30,7 @@ disk3 <--  이거 확인하고 해야 한다... disk3 가 아닐수도 있다.
   -> diskutil list  로 disk 번호 확인할것
 ```
 
-```sh
-diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
-
+```Text
 ## Catalina 설치 파일 용량이 8.26G 라서 9,5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 8.32G 이므로 약 1G 여유 있음.
 ## Big Sur 설치 파일 용량이 12.45G 라서 14.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.18GB 이므로 1.3G 여유 있음.
 ## Monterey 설치 파일 용량이 12.45G 임. 15G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.66GB 이므로 1.2GB 여유 있음.
@@ -41,6 +39,10 @@ diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
 ## Sequoia 설치 파일 용량이 15.71G 라서 18.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 17.22GB 이므로 1.15GB 여유 있음.
 
 ## JHFS+ Util R 는 Util 파티션에 남은 용량 전체를 할당한다.
+```
+
+```sh
+diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
 
 diskutil partitionDisk disk3 GPT \
  JHFS+ Catalina 9.5G \
