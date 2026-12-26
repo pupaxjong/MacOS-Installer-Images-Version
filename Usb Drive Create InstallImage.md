@@ -13,7 +13,7 @@
 카탈리니(20.25.8) 은 직접 다운로드 주소가 없어서 앱스토어에서 MacOS 설치쪽 찾아서 카탈리나만 다운로드를 한다.
 ```
 
-### 직접 다운로드하기
+#### 직접 다운로드하기
 - [Big Sur 11.7.11](https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg)
 - [Monterey 12.7.6](https://swcdn.apple.com/content/downloads/24/16/062-40406-A_LQ4WW26M04/j7bl9ygay5prezturwh72ai10fvseh2uhw/InstallAssistant.pkg)
 - [Ventura 13.7.8](https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg)
