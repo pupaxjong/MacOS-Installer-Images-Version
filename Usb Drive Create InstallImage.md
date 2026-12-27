@@ -54,7 +54,7 @@ disk3 <--  이거 확인하고 해야 한다... disk3 이 아닐수도 있다.
   -> diskutil list 로 disk 번호 확인할것
 ```
 
-```sh
+```bash
 diskutil list
 ```
 
