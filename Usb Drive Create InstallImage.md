@@ -14,11 +14,20 @@
 ```
 
 #### 직접 다운로드하기
-- [Big Sur 11.7.11](https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg)
-- [Monterey 12.7.6](https://swcdn.apple.com/content/downloads/24/16/062-40406-A_LQ4WW26M04/j7bl9ygay5prezturwh72ai10fvseh2uhw/InstallAssistant.pkg)
-- [Ventura 13.7.8](https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg)
-- [Sonoma 14.8.10](https://swcdn.apple.com/content/downloads/57/63/142-25748-A_9TJ4EWAV9X/kai6jx18zkb0vhaxe8wss69i17hx7furqv/InstallAssistant.pkg)
-- [Sequoia 15.8.5](https://swcdn.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/InstallAssistant.pkg)
+[참고 사이트](https://kimsungjin.tistory.com/184)
+- Catalina 10.15.7 (19H15))
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-catalina/id1466841314?mt=12)
+- [Big Sur 11.7.11 20G1443) / 2026-02-02 다운로드](https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg)
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-big-sur/id1526878132?mt=12)
+- [Monterey 12.7.6 ( 21H1320 ) 다운로드](https://swcdn.apple.com/content/downloads/24/16/062-40406-A_LQ4WW26M04/j7bl9ygay5prezturwh72ai10fvseh2uhw/InstallAssistant.pkg)
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-monterey/id1576738294?mt=12)
+- [Ventura 13.7.8 (22H730) 다운로드](https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg)
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-ventura/id1638787999?mt=12)
+- [Sonoma 14.8.10 ( 23J643) / 2026-12-2 다운로드1](https://swcdn.apple.com/content/downloads/57/63/142-25748-A_9TJ4EWAV9X/kai6jx18zkb0vhaxe8wss69i17hx7furqv/InstallAssistant.pkg)
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-sonoma/id6450717509?mt=12)
+- [Sequoia 15.8.5 ( 24H350 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/InstallAssistant.pkg)
+  - [App Store 다운로드](https://apps.apple.com/kr/app/macos-sequoia/id6596773750?mt=12)
+- [Tahoe 26.7.5 ( 25G450 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/56/25/142-76409-A_12GDBACTIY/h1z8je5npxmtjlll9qr3pnc4gsm5b6dnmf/InstallAssistant.pkg)
 
 ---
 
