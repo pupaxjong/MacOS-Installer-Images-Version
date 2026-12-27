@@ -14,6 +14,8 @@
 ```
 
 #### 직접 다운로드하기
+- 다운로드후 dmg, pkg 인 경우 실행해서 설치를 한다.
+  
 [새로운 버전 나오면 참고 사이트](https://kimsungjin.tistory.com/184)
 - Catalina 10.15.7 (19H15))
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-catalina/id1466841314?mt=12)
