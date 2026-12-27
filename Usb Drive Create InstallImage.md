@@ -28,7 +28,7 @@
 - [Sequoia 15.8.5 ( 24H350 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/InstallAssistant.pkg)
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-sequoia/id6596773750?mt=12)
 - [Tahoe 26.7.5 ( 25G450 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/56/25/142-76409-A_12GDBACTIY/h1z8je5npxmtjlll9qr3pnc4gsm5b6dnmf/InstallAssistant.pkg)
-- [macOS macOS Golden Gate 27.3.1 ( 26C91 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/33/00/142-85179-A_BI2UYQKGIR/5bgv9y58t2u9sspnqybpcwqutkyzysmlb1/InstallAssistant.pkg)
+- [Golden Gate 27.3.1 ( 26C91 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/33/00/142-85179-A_BI2UYQKGIR/5bgv9y58t2u9sspnqybpcwqutkyzysmlb1/InstallAssistant.pkg)
 
 
 ---
