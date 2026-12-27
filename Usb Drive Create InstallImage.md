@@ -23,7 +23,7 @@
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-monterey/id1576738294?mt=12)
 - [Ventura 13.7.8 (22H730) 다운로드](https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg)
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-ventura/id1638787999?mt=12)
-- [Sonoma 14.8.10 ( 23J643) / 2026-12-2 다운로드1](https://swcdn.apple.com/content/downloads/57/63/142-25748-A_9TJ4EWAV9X/kai6jx18zkb0vhaxe8wss69i17hx7furqv/InstallAssistant.pkg)
+- [Sonoma 14.8.10 ( 23J643) / 2026-12-21 다운로드1](https://swcdn.apple.com/content/downloads/57/63/142-25748-A_9TJ4EWAV9X/kai6jx18zkb0vhaxe8wss69i17hx7furqv/InstallAssistant.pkg)
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-sonoma/id6450717509?mt=12)
 - [Sequoia 15.8.5 ( 24H350 ) / 2026-12-21 다운로드](https://swcdn.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/InstallAssistant.pkg)
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-sequoia/id6596773750?mt=12)
