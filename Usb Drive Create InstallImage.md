@@ -14,7 +14,7 @@
 ```
 
 #### 직접 다운로드하기
-[참고 사이트](https://kimsungjin.tistory.com/184)
+[새로운 버전 나오면 참고 사이트](https://kimsungjin.tistory.com/184)
 - Catalina 10.15.7 (19H15))
   - [App Store 다운로드](https://apps.apple.com/kr/app/macos-catalina/id1466841314?mt=12)
 - [Big Sur 11.7.11 20G1443) / 2026-02-02 다운로드](https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg)
