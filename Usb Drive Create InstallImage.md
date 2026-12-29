@@ -38,19 +38,6 @@
 ## usb 드라이브 파티션 나누기할때
 
 ```text
-Catalina 설치 파일 용량이 8.26G 라서 9,5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 8.32G 이므로 약 1G 여유 있음.
-Big Sur 설치 파일 용량이 12.45G 라서 14.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.18GB 이므로 1.3G 여유 있음.
-Monterey 설치 파일 용량이 12.45G 임. 15G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.66GB 이므로 1.2GB 여유 있음.
-Ventura 설치 파일 용량이 12.24G 라서 15G 용량으로 파티션 생섬. 실제 생선한 설치 이미지 사이즈는 13.50GB 이므로 1.37GB 여유 있음.
-Sonoma 설치 파일 용량이 13.7G 라서 16.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 15.04GB 이므로 1.3GB 여유 있음.
-Sequoia 설치 파일 용량이 15.71G 라서 18.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 17.22GB 이므로 1.15GB 여유 있음.
-Tahoe 설치 파일 용량이 17.1G 라서 19.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 18.44GB 이므로 1GB 여유 있음.
-Golden Gate 설치 파일 용량이 16.8G 라서 19G 용량으로 파티션 생성.
-
-JHFS+ Util R 는 Util 파티션에 남은 용량 전체를 할당한다.
-```
-
-```text
 disk3 <--  이거 확인하고 해야 한다... disk3 이 아닐수도 있다.
 디스크 유틸리티앱에서 확인하거나
 터미널에서 확인할 경우
@@ -67,7 +54,30 @@ diskutil list
 diskutil eraseDisk JHFS+ USB_TEMP GPT disk3
 ```
 
-- 파티션을 필요한 갯수만큼 추가해서 생성한다. Sequoia 까지 6개만 만들거라서 6개만 생성한다.
+```text
+Catalina 설치 파일 용량이 8.26G 라서 9,5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 8.32G 이므로 약 1G 여유 있음.
+Big Sur 설치 파일 용량이 12.45G 라서 14.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.18GB 이므로 1.3G 여유 있음.
+Monterey 설치 파일 용량이 12.45G 임. 15G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 13.66GB 이므로 1.2GB 여유 있음.
+Ventura 설치 파일 용량이 12.24G 라서 15G 용량으로 파티션 생섬. 실제 생선한 설치 이미지 사이즈는 13.50GB 이므로 1.37GB 여유 있음.
+Sonoma 설치 파일 용량이 13.7G 라서 16.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 15.04GB 이므로 1.3GB 여유 있음.
+Sequoia 설치 파일 용량이 15.71G 라서 18.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 17.22GB 이므로 1.15GB 여유 있음.
+Tahoe 설치 파일 용량이 17.1G 라서 19.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 18.44GB 이므로 1GB 여유 있음.
+
+JHFS+ Util R 는 Util 파티션에 남은 용량 전체를 할당한다.
+```
+~~Golden Gate 설치 파일 용량이 16.8G 라서 19.5G 용량으로 파티션 생성.~~
+
+<br>
+
+- arm 전용 MacOS 체크
+  - Tahoe 까지는 x86_64, arm 까지 지원이었는데..
+  - Goled Gate 부터는 arm 전용이라 인텔기반 맥에서는 설치 이미지를 만들수가 없음.
+  - 확인 방법.
+    ```sh
+    lipo -archs "/Applications/Install macOS 27 Golden Gate.app/Contents/Resources/createinstallmedia"
+    ```
+
+- 파티션을 필요한 갯수만큼 추가해서 생성한다. Tahoe 까지 7개만 만들거라서 7개만 생성한다.
 - Util 파티션은 남은 용량을 사용한다.
   - 차후에 새로운 OS 추가할 경우 Util 에서 파티션 분할해서 사용한다.
   - 디스크 유틸리티 앱에서 분할해도 되고
@@ -81,9 +91,9 @@ diskutil partitionDisk disk3 GPT \
  JHFS+ Sonoma 16.5G \
  JHFS+ Sequoia 18.5G \
  JHFS+ Tahoe 19.5G \
- JHFS+ GoldenGate 19.5G\
  JHFS+ Util R
 ```
+
 
 ### 파티션 분리할때 - 터미널에서 할 경우
 
@@ -115,8 +125,10 @@ sudo /Applications/Install\ macOS\ Ventura.app/Contents/Resources/createinstallm
 sudo /Applications/Install\ macOS\ Sonoma.app/Contents/Resources/createinstallmedia --volume /Volumes/Sonoma --nointeraction && \
 sudo /Applications/Install\ macOS\ Sequoia.app/Contents/Resources/createinstallmedia --volume /Volumes/Sequoia --nointeraction && \
 sudo /Applications/Install\ macOS\ Tahoe.app/Contents/Resources/createinstallmedia --volume /Volumes/Tahoe --nointeraction && \
-sudo /Applications/Install\ macOS\ 27\ Golden\ Gate.app/Contents/Resources/createinstallmedia --volume /Volumes/GoldenGate --nointeraction
 ```
+
+~~sudo /Applications/Install\ macOS\ 27\ Golden\ Gate.app/Contents/Resources/createinstallmedia --volume /Volumes/GoldenGate --nointeraction~~
+
 
 ---
 
