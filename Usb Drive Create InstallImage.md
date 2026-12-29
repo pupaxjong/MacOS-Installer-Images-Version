@@ -91,7 +91,7 @@ diskutil partitionDisk disk3 GPT \
  JHFS+ Ventura 15G \
  JHFS+ Sonoma 16.5G \
  JHFS+ Sequoia 18.5G \
- JHFS+ Tahoe 19.5G \
+ JHFS+ Tahoe 21.5G \
  JHFS+ Util R
 ```
 
