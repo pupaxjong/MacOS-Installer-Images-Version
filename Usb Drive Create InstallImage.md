@@ -44,7 +44,7 @@ Monterey 설치 파일 용량이 12.45G 임. 15G 용량으로 파티션 생섬. 
 Ventura 설치 파일 용량이 12.24G 라서 15G 용량으로 파티션 생섬. 실제 생선한 설치 이미지 사이즈는 13.50GB 이므로 1.37GB 여유 있음.
 Sonoma 설치 파일 용량이 13.7G 라서 16.5G 용량으로 파티션 생섬. 실제 생성한 설치 이미지 사이즈는 15.04GB 이므로 1.3GB 여유 있음.
 Sequoia 설치 파일 용량이 15.71G 라서 18.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 17.22GB 이므로 1.15GB 여유 있음.
-Tahoe 설치 파일 용량이 17.1G 라서 19G 용량으로 파티션 생성.
+Tahoe 설치 파일 용량이 17.1G 라서 19.5G 용량으로 파티션 생성. 실제 생성한 설치 이미지 사이즈는 18.44GB 이므로 1GB 여유 있음.
 Golden Gate 설치 파일 용량이 16.8G 라서 19G 용량으로 파티션 생성.
 
 JHFS+ Util R 는 Util 파티션에 남은 용량 전체를 할당한다.
@@ -80,8 +80,8 @@ diskutil partitionDisk disk3 GPT \
  JHFS+ Ventura 15G \
  JHFS+ Sonoma 16.5G \
  JHFS+ Sequoia 18.5G \
- JHFS+ Tahoe 19G \
- JHFS+ GoldenGate 19G\
+ JHFS+ Tahoe 19.5G \
+ JHFS+ GoldenGate 19.5G\
  JHFS+ Util R
 ```
 
